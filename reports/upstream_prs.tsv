@@ -42,6 +42,7 @@ stackstorm-nagios#8	-	no	KOezcanAtWork	2023-06-15	Patch 1	https://github.com/Sta
 stackstorm-napalm_logs#5	-	no	blag	2022-05-12	Require python 2 and 3 to deploy	https://github.com/StackStorm-Exchange/stackstorm-napalm_logs/pull/5
 stackstorm-netbox#41	-	no	lucasfontini	2023-10-05	Update patch.ipam.ip_addresses.yaml	https://github.com/StackStorm-Exchange/stackstorm-netbox/pull/41
 stackstorm-netbox#57	-	no	johanek	2026-03-04	Fix GET detail route when id is array (single vs multi-id)	https://github.com/StackStorm-Exchange/stackstorm-netbox/pull/57
+stackstorm-netbox#60	new	no	JD-ISWT	2026-12-04	Update 4.7	https://github.com/StackStorm-Exchange/stackstorm-netbox/pull/60
 stackstorm-networking_utils#8	-	no	lakshmi-kannan	2023-02-14	WIP: Add a tcpdump pcap write action	https://github.com/StackStorm-Exchange/stackstorm-networking_utils/pull/8
 stackstorm-openstack#41	-	no	gwaewion	2025-03-31	server.reboot's 'hard' and 'soft' parameters were redefined as booleans	https://github.com/StackStorm-Exchange/stackstorm-openstack/pull/41
 stackstorm-openstack#42	-	no	gwaewion	2025-03-31	port.set doesn't work without munch	https://github.com/StackStorm-Exchange/stackstorm-openstack/pull/42

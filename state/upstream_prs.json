@@ -57,6 +57,7 @@
   "stackstorm-napalm_logs#5",
   "stackstorm-netbox#41",
   "stackstorm-netbox#57",
+  "stackstorm-netbox#60",
   "stackstorm-networking_utils#8",
   "stackstorm-openstack#41",
   "stackstorm-openstack#42",
